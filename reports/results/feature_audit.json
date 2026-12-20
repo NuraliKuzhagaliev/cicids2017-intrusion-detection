@@ -1,0 +1,357 @@
+{
+ "chance": {
+  "attack AP": 0.2073825,
+  "day": 0.2,
+  "host": 0.08333333333333333
+ },
+ "rows": [
+  {
+   "feature": "Init_Win_bytes_forward",
+   "attack AP": 0.7471929056527014,
+   "day (benign only)": 0.2703736669638285,
+   "host (benign only)": 0.3073285309574734
+  },
+  {
+   "feature": "Total Length of Fwd Packets",
+   "attack AP": 0.7792707562725374,
+   "day (benign only)": 0.2842513665358531,
+   "host (benign only)": 0.25924318598041834
+  },
+  {
+   "feature": "Fwd Packet Length Max",
+   "attack AP": 0.7234979074117905,
+   "day (benign only)": 0.27715936350194426,
+   "host (benign only)": 0.25284616715084357
+  },
+  {
+   "feature": "Fwd IAT Max",
+   "attack AP": 0.6036751306116414,
+   "day (benign only)": 0.23622565042103102,
+   "host (benign only)": 0.2501095908951546
+  },
+  {
+   "feature": "Fwd Header Length",
+   "attack AP": 0.6031277382734459,
+   "day (benign only)": 0.24911789695249414,
+   "host (benign only)": 0.2408545442739823
+  },
+  {
+   "feature": "Fwd Packet Length Mean",
+   "attack AP": 0.5558361930104601,
+   "day (benign only)": 0.283401252393698,
+   "host (benign only)": 0.23711474045896197
+  },
+  {
+   "feature": "Fwd IAT Mean",
+   "attack AP": 0.547537595813997,
+   "day (benign only)": 0.23482764960784355,
+   "host (benign only)": 0.2357129606301794
+  },
+  {
+   "feature": "Fwd IAT Total",
+   "attack AP": 0.5915882169881519,
+   "day (benign only)": 0.2347023783562645,
+   "host (benign only)": 0.23554883309081234
+  },
+  {
+   "feature": "Bwd IAT Max",
+   "attack AP": 0.49714614611192565,
+   "day (benign only)": 0.2429114858383074,
+   "host (benign only)": 0.23441546300383329
+  },
+  {
+   "feature": "Bwd IAT Total",
+   "attack AP": 0.4924107739444509,
+   "day (benign only)": 0.2354335990772672,
+   "host (benign only)": 0.2255093163608756
+  },
+  {
+   "feature": "Bwd IAT Mean",
+   "attack AP": 0.46280936304080084,
+   "day (benign only)": 0.2382712347705505,
+   "host (benign only)": 0.22544110321970168
+  },
+  {
+   "feature": "Bwd Header Length",
+   "attack AP": 0.5838630225251875,
+   "day (benign only)": 0.23907790026503178,
+   "host (benign only)": 0.22509756622578422
+  },
+  {
+   "feature": "Average Packet Size",
+   "attack AP": 0.8453066494866988,
+   "day (benign only)": 0.26857933107557846,
+   "host (benign only)": 0.2249975635952903
+  },
+  {
+   "feature": "Min Packet Length",
+   "attack AP": 0.3902020285421325,
+   "day (benign only)": 0.2663821644470742,
+   "host (benign only)": 0.2244790169414197
+  },
+  {
+   "feature": "Max Packet Length",
+   "attack AP": 0.7267001808315529,
+   "day (benign only)": 0.2761529017677062,
+   "host (benign only)": 0.2240095050736283
+  },
+  {
+   "feature": "Fwd Packet Length Min",
+   "attack AP": 0.39570022317904674,
+   "day (benign only)": 0.267731231261214,
+   "host (benign only)": 0.22383886873971495
+  },
+  {
+   "feature": "Bwd Packet Length Max",
+   "attack AP": 0.7537779942909739,
+   "day (benign only)": 0.24586446523801214,
+   "host (benign only)": 0.21887937136682387
+  },
+  {
+   "feature": "Packet Length Std",
+   "attack AP": 0.8442433112102908,
+   "day (benign only)": 0.2461793023232442,
+   "host (benign only)": 0.2188592716561526
+  },
+  {
+   "feature": "Packet Length Mean",
+   "attack AP": 0.810199916303282,
+   "day (benign only)": 0.27174077453725076,
+   "host (benign only)": 0.21797853897901143
+  },
+  {
+   "feature": "Flow IAT Std",
+   "attack AP": 0.5300076521447734,
+   "day (benign only)": 0.23925047541715233,
+   "host (benign only)": 0.21760662876845302
+  },
+  {
+   "feature": "Flow IAT Mean",
+   "attack AP": 0.5730186298014981,
+   "day (benign only)": 0.24268753244012573,
+   "host (benign only)": 0.2133350567953337
+  },
+  {
+   "feature": "Total Fwd Packets",
+   "attack AP": 0.4089439572325583,
+   "day (benign only)": 0.23016808858917842,
+   "host (benign only)": 0.21223968159044782
+  },
+  {
+   "feature": "Fwd Packets/s",
+   "attack AP": 0.5735394683640054,
+   "day (benign only)": 0.2419859216394745,
+   "host (benign only)": 0.21195422620665538
+  },
+  {
+   "feature": "Total Length of Bwd Packets",
+   "attack AP": 0.8041887864065711,
+   "day (benign only)": 0.25264576058126736,
+   "host (benign only)": 0.2091581537987455
+  },
+  {
+   "feature": "Fwd IAT Min",
+   "attack AP": 0.3779875452583229,
+   "day (benign only)": 0.2293996969549557,
+   "host (benign only)": 0.2063327851369341
+  },
+  {
+   "feature": "Flow Packets/s",
+   "attack AP": 0.5981742515912293,
+   "day (benign only)": 0.2424360783034233,
+   "host (benign only)": 0.20542807199259316
+  },
+  {
+   "feature": "Flow IAT Min",
+   "attack AP": 0.41600229869894284,
+   "day (benign only)": 0.22620220914243339,
+   "host (benign only)": 0.20418610970546094
+  },
+  {
+   "feature": "Flow Duration",
+   "attack AP": 0.6283983779979619,
+   "day (benign only)": 0.24061565292171436,
+   "host (benign only)": 0.2035494494912631
+  },
+  {
+   "feature": "act_data_pkt_fwd",
+   "attack AP": 0.35549402875866976,
+   "day (benign only)": 0.2475720928379836,
+   "host (benign only)": 0.20332001378808937
+  },
+  {
+   "feature": "Flow IAT Max",
+   "attack AP": 0.642295173189788,
+   "day (benign only)": 0.24108462901676014,
+   "host (benign only)": 0.2024775533404671
+  },
+  {
+   "feature": "Bwd Packets/s",
+   "attack AP": 0.638512446849886,
+   "day (benign only)": 0.24498555407366124,
+   "host (benign only)": 0.20100319165883995
+  },
+  {
+   "feature": "Flow Bytes/s",
+   "attack AP": 0.6491726328664171,
+   "day (benign only)": 0.2654396920525274,
+   "host (benign only)": 0.20093443087576732
+  },
+  {
+   "feature": "Bwd Packet Length Min",
+   "attack AP": 0.386701286047356,
+   "day (benign only)": 0.2330745991607853,
+   "host (benign only)": 0.19953383659510313
+  },
+  {
+   "feature": "Total Backward Packets",
+   "attack AP": 0.4737531997468308,
+   "day (benign only)": 0.22965281888050262,
+   "host (benign only)": 0.19857366074503005
+  },
+  {
+   "feature": "Bwd Packet Length Mean",
+   "attack AP": 0.7725090236108552,
+   "day (benign only)": 0.24535083813297914,
+   "host (benign only)": 0.19795937285058895
+  },
+  {
+   "feature": "Init_Win_bytes_backward",
+   "attack AP": 0.7677959268918297,
+   "day (benign only)": 0.23462581517216613,
+   "host (benign only)": 0.1914754902739586
+  },
+  {
+   "feature": "Bwd IAT Min",
+   "attack AP": 0.4672544352944493,
+   "day (benign only)": 0.22340572674832954,
+   "host (benign only)": 0.18848736408972452
+  },
+  {
+   "feature": "Fwd IAT Std",
+   "attack AP": 0.50439134593243,
+   "day (benign only)": 0.2214220451568502,
+   "host (benign only)": 0.17889438746951103
+  },
+  {
+   "feature": "Down/Up Ratio",
+   "attack AP": 0.24744378319431362,
+   "day (benign only)": 0.2215952896153431,
+   "host (benign only)": 0.16716029880583852
+  },
+  {
+   "feature": "Fwd Packet Length Std",
+   "attack AP": 0.48238471434619434,
+   "day (benign only)": 0.2374608970161049,
+   "host (benign only)": 0.16520058342332214
+  },
+  {
+   "feature": "Bwd IAT Std",
+   "attack AP": 0.43519742838424375,
+   "day (benign only)": 0.22836963834749682,
+   "host (benign only)": 0.16420917989636857
+  },
+  {
+   "feature": "min_seg_size_forward",
+   "attack AP": 0.38614761551038157,
+   "day (benign only)": 0.24872009891819408,
+   "host (benign only)": 0.16306361693888535
+  },
+  {
+   "feature": "Is UDP",
+   "attack AP": 0.31619752366184856,
+   "day (benign only)": 0.21463158306177466,
+   "host (benign only)": 0.15110873603094407
+  },
+  {
+   "feature": "Is TCP",
+   "attack AP": 0.31652796668126665,
+   "day (benign only)": 0.214562085796857,
+   "host (benign only)": 0.1510917621367933
+  },
+  {
+   "feature": "Bwd Packet Length Std",
+   "attack AP": 0.5802909355214538,
+   "day (benign only)": 0.22233659909983755,
+   "host (benign only)": 0.14610813843629353
+  },
+  {
+   "feature": "Idle Max",
+   "attack AP": 0.4550452408363243,
+   "day (benign only)": 0.22578740454857532,
+   "host (benign only)": 0.14048809501043813
+  },
+  {
+   "feature": "Idle Mean",
+   "attack AP": 0.4473027867001074,
+   "day (benign only)": 0.2222530335720721,
+   "host (benign only)": 0.13551342225231966
+  },
+  {
+   "feature": "Idle Min",
+   "attack AP": 0.4481700403695592,
+   "day (benign only)": 0.21864132620531765,
+   "host (benign only)": 0.13505510045842634
+  },
+  {
+   "feature": "ACK Flag Count",
+   "attack AP": 0.22766104403105553,
+   "day (benign only)": 0.2127489652801608,
+   "host (benign only)": 0.13414863407430114
+  },
+  {
+   "feature": "PSH Flag Count",
+   "attack AP": 0.27712976312967275,
+   "day (benign only)": 0.21992639724511917,
+   "host (benign only)": 0.12750005423342448
+  },
+  {
+   "feature": "URG Flag Count",
+   "attack AP": 0.2249938047790003,
+   "day (benign only)": 0.21146910068338615,
+   "host (benign only)": 0.12341101951885859
+  },
+  {
+   "feature": "Active Min",
+   "attack AP": 0.476299538136239,
+   "day (benign only)": 0.21530817933637994,
+   "host (benign only)": 0.12124631591848944
+  },
+  {
+   "feature": "Active Mean",
+   "attack AP": 0.4756175414637853,
+   "day (benign only)": 0.215266891255491,
+   "host (benign only)": 0.12085870105418166
+  },
+  {
+   "feature": "Active Max",
+   "attack AP": 0.4708296777301089,
+   "day (benign only)": 0.21632303400944702,
+   "host (benign only)": 0.12025834065721143
+  },
+  {
+   "feature": "Idle Std",
+   "attack AP": 0.23997017952787983,
+   "day (benign only)": 0.20907181275202152,
+   "host (benign only)": 0.11344254498429857
+  },
+  {
+   "feature": "Active Std",
+   "attack AP": 0.22239541810098898,
+   "day (benign only)": 0.2050756832517715,
+   "host (benign only)": 0.09898100899102698
+  },
+  {
+   "feature": "FIN Flag Count",
+   "attack AP": 0.23701793855053688,
+   "day (benign only)": 0.20259247468557068,
+   "host (benign only)": 0.09137142908336542
+  },
+  {
+   "feature": "Fwd PSH Flags",
+   "attack AP": 0.21352179713927952,
+   "day (benign only)": 0.20596658226949277,
+   "host (benign only)": 0.09046150780825492
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "rows": [
+  {
+   "variant": "residual + cosine (chosen)",
+   "seed": 42,
+   "val_pr_auc": 0.9882047667163221,
+   "best_epoch": 9
+  },
+  {
+   "variant": "residual + cosine (chosen)",
+   "seed": 1024,
+   "val_pr_auc": 0.9902794015915184,
+   "best_epoch": 16
+  },
+  {
+   "variant": "residual + cosine (chosen)",
+   "seed": 2026,
+   "val_pr_auc": 0.9895537088603614,
+   "best_epoch": 15
+  },
+  {
+   "variant": "no residual",
+   "seed": 42,
+   "val_pr_auc": 0.9888354289513375,
+   "best_epoch": 15
+  },
+  {
+   "variant": "no residual",
+   "seed": 1024,
+   "val_pr_auc": 0.9887277174694322,
+   "best_epoch": 13
+  },
+  {
+   "variant": "no residual",
+   "seed": 2026,
+   "val_pr_auc": 0.9890197831828509,
+   "best_epoch": 9
+  },
+  {
+   "variant": "constant learning rate",
+   "seed": 42,
+   "val_pr_auc": 0.9886391761006372,
+   "best_epoch": 9
+  },
+  {
+   "variant": "constant learning rate",
+   "seed": 1024,
+   "val_pr_auc": 0.9900163104306685,
+   "best_epoch": 24
+  },
+  {
+   "variant": "constant learning rate",
+   "seed": 2026,
+   "val_pr_auc": 0.9887628948342595,
+   "best_epoch": 14
+  }
+ ]
+}

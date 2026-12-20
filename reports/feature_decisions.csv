@@ -1,0 +1,86 @@
+column,decision,category,reason
+Flow ID,dropped,identifier,"Concatenated 5-tuple: identifies the session, not its behaviour."
+Source IP,dropped,identifier,One attacker address (172.16.0.1) emits almost every attack.
+Source Port,dropped,identifier,Ephemeral port; enumerates connections of an attack tool.
+Destination IP,dropped,identifier,One victim (192.168.10.50) receives almost every attack.
+Destination Port,dropped,identifier,"Reveals the scenario (21 FTP-Patator, 22 SSH-Patator, 444 Heartbleed)."
+Timestamp,dropped,identifier,Attacks ran in fixed windows; used only to build the split.
+Capture,dropped,identifier,File name equals the scenario name.
+Protocol,kept,encoded,"Re-encoded as two indicators, Is TCP and Is UDP."
+Flow Duration,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Total Fwd Packets,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Total Backward Packets,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Total Length of Fwd Packets,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Total Length of Bwd Packets,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Fwd Packet Length Max,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Fwd Packet Length Min,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Fwd Packet Length Mean,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Fwd Packet Length Std,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Bwd Packet Length Max,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Bwd Packet Length Min,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Bwd Packet Length Mean,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Bwd Packet Length Std,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Flow Bytes/s,kept,behavioural,"Rate of the flow; NaN/Inf repaired, stress-tested."
+Flow Packets/s,kept,behavioural,"Rate of the flow; NaN/Inf repaired, stress-tested."
+Flow IAT Mean,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Flow IAT Std,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Flow IAT Max,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Flow IAT Min,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Fwd IAT Total,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Fwd IAT Mean,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Fwd IAT Std,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Fwd IAT Max,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Fwd IAT Min,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Bwd IAT Total,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Bwd IAT Mean,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Bwd IAT Std,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Bwd IAT Max,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Bwd IAT Min,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Fwd PSH Flags,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Bwd PSH Flags,dropped,constant,Most frequent value covers 100.0000% of Train.
+Fwd URG Flags,dropped,near-constant,Most frequent value covers 99.9949% of Train.
+Bwd URG Flags,dropped,constant,Most frequent value covers 100.0000% of Train.
+Fwd Header Length,dropped,host fingerprint,"Divided by the packet count it gives the mean TCP header size, the same fingerprint as min_seg_size_forward."
+Bwd Header Length,dropped,host fingerprint,Same for the responding host.
+Fwd Packets/s,kept,behavioural,"Rate of the flow; NaN/Inf repaired, stress-tested."
+Bwd Packets/s,kept,behavioural,"Rate of the flow; NaN/Inf repaired, stress-tested."
+Min Packet Length,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Max Packet Length,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Packet Length Mean,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Packet Length Std,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Packet Length Variance,dropped,duplicate,Same information as Packet Length Std.
+FIN Flag Count,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+SYN Flag Count,dropped,duplicate,Same information as Fwd PSH Flags.
+RST Flag Count,dropped,near-constant,Most frequent value covers 99.9734% of Train.
+PSH Flag Count,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+ACK Flag Count,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+URG Flag Count,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+CWE Flag Count,dropped,near-constant,Most frequent value covers 99.9949% of Train.
+ECE Flag Count,dropped,near-constant,Most frequent value covers 99.9733% of Train.
+Down/Up Ratio,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Average Packet Size,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+Avg Fwd Segment Size,dropped,duplicate,Same information as Fwd Packet Length Mean.
+Avg Bwd Segment Size,dropped,duplicate,Same information as Bwd Packet Length Mean.
+Fwd Header Length.1,dropped,duplicate,Same information as Fwd Header Length.
+Fwd Avg Bytes/Bulk,dropped,constant,Most frequent value covers 100.0000% of Train.
+Fwd Avg Packets/Bulk,dropped,constant,Most frequent value covers 100.0000% of Train.
+Fwd Avg Bulk Rate,dropped,constant,Most frequent value covers 100.0000% of Train.
+Bwd Avg Bytes/Bulk,dropped,constant,Most frequent value covers 100.0000% of Train.
+Bwd Avg Packets/Bulk,dropped,constant,Most frequent value covers 100.0000% of Train.
+Bwd Avg Bulk Rate,dropped,constant,Most frequent value covers 100.0000% of Train.
+Subflow Fwd Packets,dropped,duplicate,Same information as Total Fwd Packets.
+Subflow Fwd Bytes,dropped,duplicate,Same information as Total Length of Fwd Packets.
+Subflow Bwd Packets,dropped,duplicate,Same information as Total Backward Packets.
+Subflow Bwd Bytes,dropped,duplicate,Same information as Total Length of Bwd Packets.
+Init_Win_bytes_forward,dropped,host fingerprint,"Initial TCP window is set by the sender's OS/tool, not by the attack; best single predictor of the host inside BENIGN traffic."
+Init_Win_bytes_backward,dropped,host fingerprint,Same fingerprint for the responding host (one victim server).
+act_data_pkt_fwd,kept,behavioural,"Packet count, size or flag statistic of the flow itself."
+min_seg_size_forward,dropped,host fingerprint,Minimum TCP header size: depends on the sender's TCP options.
+Active Mean,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Active Std,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Active Max,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Active Min,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Idle Mean,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Idle Std,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Idle Max,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
+Idle Min,kept,behavioural,"Timing of the flow; audited, stress-tested by time stretching."
