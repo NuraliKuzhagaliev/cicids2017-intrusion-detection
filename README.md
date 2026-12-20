@@ -77,5 +77,5 @@ The dataset is not redistributed here. The full reference list is at the end of 
 
 ## Generative AI disclosure
 
-The code, tests and text were produced with Claude Code (Anthropic) from the assignment brief. All reported numbers come from running
+The code was produced with Claude Code from the assignment brief. All reported numbers come from running
 this repository on the dataset above. No external code was copied.
