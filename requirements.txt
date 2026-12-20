@@ -1,0 +1,17 @@
+# Install PyTorch first, with the build that matches your machine, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126   (NVIDIA GPU)
+#   pip install torch                                                      (CPU)
+torch>=2.5
+numpy>=2.0
+pandas>=2.2
+pyarrow>=17
+scikit-learn>=1.5,<1.14  # LogisticRegression(C=...) is removed in 1.14
+scipy>=1.13
+matplotlib>=3.9
+joblib>=1.4
+threadpoolctl>=3.5
+psutil>=6.0
+jupyter
+nbconvert
+pytest>=8
+ruff
